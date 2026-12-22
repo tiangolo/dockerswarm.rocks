@@ -43,6 +43,7 @@
 
 ### Internal
 
+* ⬆ Bump the github-actions group across 1 directory with 2 updates. PR [#397](https://github.com/tiangolo/dockerswarm.rocks/pull/397) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the python-packages group across 1 directory with 9 updates. PR [#399](https://github.com/tiangolo/dockerswarm.rocks/pull/399) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the github-actions group across 1 directory with 10 updates. PR [#392](https://github.com/tiangolo/dockerswarm.rocks/pull/392) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump certifi from 2026.5.20 to 2026.10.18. PR [#391](https://github.com/tiangolo/dockerswarm.rocks/pull/391) by [@dependabot[bot]](https://github.com/apps/dependabot).
